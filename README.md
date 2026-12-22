@@ -8,7 +8,7 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently **Mobile Application Developer at Bots Edge Pvt, Chennai**
+- 🔭 **Mobile Application Developer based in Chennai, India**
 - 📱 Specialising in **React Native, TypeScript, Redux Toolkit & React Navigation**
 - 🍎🤖 iOS & Android — 3 years iOS experience, native module/SDK integration
 - 🔥 **Firebase Auth, Firebase Push Notifications (FCM)**, OneSignal
