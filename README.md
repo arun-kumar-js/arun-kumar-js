@@ -1,85 +1,37 @@
-<h1 align="center">Hi 👋, I'm Arunkumar</h1>
-<h3 align="center">A Passionate on React Native and MERN stack</h3>
+# Hi 👋, I'm Arunkumar Packiyasamy
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=arun-kumar-js&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+### Senior React Native Developer | Mobile Application Developer
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=arun-kumar-js&theme=radical&no-frame=true&margin-w=15" alt="GitHub Trophies" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/arunkumar-packiyasamy-09221a352/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+📱 4+ years building mobile apps for iOS & Android · Chennai, India
 
 ---
 
-### 👨‍💻 About Me  
-- 🔭 I’m currently working on **MERN Stack Projects**  
-- 🌱 I’m currently learning **HTML, CSS, JavaScript, MySQL, and MERN Stack**  
-- 💬 Ask me about **React, Node.js, MongoDB, and Express.js**  
-- 📫 How to reach me **srivar63@gmail.com**  
+### 👨‍💻 About Me
+
+- 🔭 Currently **Mobile Application Developer at Bots Edge Pvt, Chennai**
+- 📱 Specialising in **React Native, TypeScript, Redux Toolkit & React Navigation**
+- 🍎🤖 iOS & Android — 3 years iOS experience, native module/SDK integration
+- 🔥 **Firebase Auth, Firebase Push Notifications (FCM)**, OneSignal
+- 🎥 Real-time features with **LiveKit / WebRTC & SignalR**
+- 🚀 App Store & Google Play releases, Android TV, REST API integration
+- 🌱 Also: Angular (1 year), Kotlin & Swift basics
+- 📫 Reach me: **p.arunkumar141194@gmail.com**
+- 💼 LinkedIn: https://www.linkedin.com/in/arunkumar-p-233b7436b/
 
 ---
 
-<img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" />
+### 🛠️ Languages & Tools
 
-### 🛠️ Languages & Tools  
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/Style/CSS/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" height="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  </a>
-  <a href="https://redux.js.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-  </a>
-  <a href="https://postman.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/>
-  </a>
-</p>
+React Native · TypeScript · JavaScript · Redux Toolkit · React Navigation · Firebase · REST APIs · LiveKit/WebRTC · SignalR · OneSignal · Angular · Kotlin · Swift · Android TV · Git
 
 ---
 
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arun-kumar-js&theme=radical&show_icons=true&hide=issues,contribs" alt="Arunkumar's GitHub Stats" />
-</p>
+### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arun-kumar-js&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+![Arunkumar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=arun-kumar-js&show_icons=true&hide=issues,contribs)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arun-kumar-js&layout=compact)
 
 ---
 
-### 🏆 GitHub Achievements  
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=arun-kumar-js&theme=radical&no-frame=true&margin-w=15" alt="GitHub Trophies" />
-</p>
+*Mind on code, soul on roads 🛵*
